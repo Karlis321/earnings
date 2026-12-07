@@ -563,42 +563,42 @@
       "guidance": [],
       "reaction": {
         "benchmark": "SPX",
-        "baselineDate": "2025-12-04",
-        "baselineClose": 29.700000762939453,
+        "baselineDate": "2025-12-05",
+        "baselineClose": 30.399999618530273,
         "points": [
           {
             "horizon": "d1",
-            "absReturn": 0.02356898443128324,
-            "excessReturn": 0.02163234267362116,
+            "absReturn": -0.008223684313719955,
+            "excessReturn": -0.004746428686925919,
             "benchmark": "SPX",
-            "computedAt": "2026-12-04T12:09:13.642Z",
+            "computedAt": "2026-12-07T04:44:08.338Z",
             "populatesOn": null,
             "status": "matured"
           },
           {
             "horizon": "d3",
-            "absReturn": -0.001683540172550184,
-            "excessReturn": 0.0007388107967533641,
+            "absReturn": -0.0006579098031133074,
+            "excessReturn": -0.003027535104246971,
             "benchmark": "SPX",
-            "computedAt": "2026-12-04T12:09:13.642Z",
+            "computedAt": "2026-12-07T04:44:08.338Z",
             "populatesOn": null,
             "status": "matured"
           },
           {
             "horizon": "w1",
-            "absReturn": 0.039730584764818784,
-            "excessReturn": 0.03333141396678737,
+            "absReturn": 0.011842125489111016,
+            "excessReturn": 0.0180993662181528,
             "benchmark": "SPX",
-            "computedAt": "2026-12-04T12:09:13.642Z",
+            "computedAt": "2026-12-07T04:44:08.338Z",
             "populatesOn": null,
             "status": "matured"
           },
           {
             "horizon": "m1",
-            "absReturn": -0.12121213094249864,
-            "excessReturn": -0.13400171396459404,
+            "absReturn": -0.16611839804045023,
+            "excessReturn": -0.17347317711528432,
             "benchmark": "SPX",
-            "computedAt": "2026-12-04T12:09:13.642Z",
+            "computedAt": "2026-12-07T04:44:08.338Z",
             "populatesOn": null,
             "status": "matured"
           }
@@ -3009,6 +3009,12 @@
               "actualFamily": "sec",
               "estimateFamily": "yahoo-chart",
               "clearedAt": "2026-12-03T23:23:27.916Z"
+            },
+            {
+              "value": 80.52226960067227,
+              "actualFamily": "sec",
+              "estimateFamily": "yahoo-chart",
+              "clearedAt": "2026-12-07T05:18:48.343Z"
             }
           ],
           "superseded": [
@@ -3630,7 +3636,15 @@
             "method": "filing_manual",
             "confidence": 0.98
           },
-          "prior": null
+          "prior": null,
+          "_crossBasisSurprise": [
+            {
+              "value": -25.94324914250078,
+              "actualFamily": "sec",
+              "estimateFamily": "yahoo-trend",
+              "clearedAt": "2026-12-07T05:18:48.343Z"
+            }
+          ]
         },
         {
           "key": "cost_of_revenue_usd_m",
@@ -4365,7 +4379,58 @@
       "provenance": "estimator-median-gap",
       "provenanceAsOf": "2026-12-03T22:44:11.943Z",
       "cadence": "quarterly",
-      "metrics": [],
+      "metrics": [
+        {
+          "key": "revenue_usd_m",
+          "displayLabel": "Revenue (M)",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": {
+            "value": 901.56999,
+            "unit": "USD",
+            "source": {
+              "url": "https://finance.yahoo.com/quote/BF-B/analysis",
+              "label": "Yahoo · earningsTrend (10 analysts)",
+              "provenance": "wire",
+              "locator": null
+            },
+            "asOf": "2027-04-30",
+            "fetchedAt": "2026-12-07T04:42:56.357Z",
+            "method": "yahoo",
+            "confidence": 0.75,
+            "low_usd_m": 860.6,
+            "high_usd_m": 921.12,
+            "numberOfAnalysts": 10
+          },
+          "actual": null,
+          "prior": null
+        },
+        {
+          "key": "eps_usd",
+          "displayLabel": "EPS",
+          "isHeadline": true,
+          "surprisePct": null,
+          "estimate": {
+            "value": 0.32389,
+            "unit": "USD",
+            "source": {
+              "url": "https://finance.yahoo.com/quote/BF-B/analysis",
+              "label": "Yahoo · earningsTrend (14 analysts)",
+              "provenance": "wire",
+              "locator": null
+            },
+            "asOf": "2027-04-30",
+            "fetchedAt": "2026-12-07T04:42:56.357Z",
+            "method": "yahoo",
+            "confidence": 0.75,
+            "low": 0.3,
+            "high": 0.37,
+            "numberOfAnalysts": 14
+          },
+          "actual": null,
+          "prior": null
+        }
+      ],
       "guidance": [],
       "reaction": {
         "benchmark": "SPX",
