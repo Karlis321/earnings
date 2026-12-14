@@ -121,7 +121,20 @@
           "displayLabel": "eps usd",
           "isHeadline": false,
           "surprisePct": null,
-          "estimate": null,
+          "estimate": {
+            "value": 0.07,
+            "unit": "USD",
+            "source": {
+              "url": "https://finance.yahoo.com/quote/BXDC/analysis",
+              "label": "Yahoo · earningsChart (consensus)",
+              "provenance": "wire",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-14T10:24:29.322Z",
+            "method": "yahoo",
+            "confidence": 0.75
+          },
           "actual": {
             "value": 0.14,
             "unit": "USD/shares",
@@ -136,7 +149,15 @@
             "method": "filing_manual",
             "confidence": 0.98
           },
-          "prior": null
+          "prior": null,
+          "_crossBasisSurprise": [
+            {
+              "value": 100,
+              "actualFamily": "sec",
+              "estimateFamily": "yahoo-chart",
+              "clearedAt": "2026-12-14T11:45:44.586Z"
+            }
+          ]
         },
         {
           "key": "eps_diluted_usd",
@@ -480,6 +501,50 @@
             "confidence": 0.98
           },
           "prior": null
+        },
+        {
+          "key": "operating_income_usd_m",
+          "displayLabel": "Operating income (M)",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": null,
+          "actual": {
+            "value": -1.75,
+            "unit": "USD",
+            "source": {
+              "url": "https://finance.yahoo.com/quote/BXDC/financials",
+              "label": "Yahoo · fundamentals-timeseries",
+              "provenance": "wire",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-14T10:23:47.732Z",
+            "method": "yahoo",
+            "confidence": 0.85
+          },
+          "prior": null
+        },
+        {
+          "key": "ebit_usd_m",
+          "displayLabel": "EBIT (M)",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": null,
+          "actual": {
+            "value": 17.136,
+            "unit": "USD",
+            "source": {
+              "url": "https://finance.yahoo.com/quote/BXDC/financials",
+              "label": "Yahoo · fundamentals-timeseries",
+              "provenance": "wire",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-14T10:23:47.732Z",
+            "method": "yahoo",
+            "confidence": 0.85
+          },
+          "prior": null
         }
       ],
       "guidance": [],
@@ -517,10 +582,10 @@
           },
           {
             "horizon": "m1",
-            "absReturn": -0.10334525483214933,
-            "excessReturn": -0.05345439834329174,
+            "absReturn": -0.10155315606384764,
+            "excessReturn": -0.05430503674519599,
             "benchmark": "SPX",
-            "computedAt": "2026-12-11T12:40:11.210Z",
+            "computedAt": "2026-12-14T11:09:49.511Z",
             "populatesOn": null,
             "status": "clipped",
             "clipped": true
@@ -554,7 +619,58 @@
       "provenance": "estimator-median-gap",
       "provenanceAsOf": "2026-12-10T11:49:52.652Z",
       "cadence": "quarterly",
-      "metrics": [],
+      "metrics": [
+        {
+          "key": "revenue_usd_m",
+          "displayLabel": "Revenue (M)",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": {
+            "value": 0,
+            "unit": "USD",
+            "source": {
+              "url": "https://finance.yahoo.com/quote/BXDC/analysis",
+              "label": "Yahoo · earningsTrend (1 analysts)",
+              "provenance": "wire",
+              "locator": null
+            },
+            "asOf": "2026-12-31",
+            "fetchedAt": "2026-12-14T11:08:30.887Z",
+            "method": "yahoo",
+            "confidence": 0.75,
+            "low_usd_m": 0,
+            "high_usd_m": 0,
+            "numberOfAnalysts": 1
+          },
+          "actual": null,
+          "prior": null
+        },
+        {
+          "key": "eps_usd",
+          "displayLabel": "EPS",
+          "isHeadline": true,
+          "surprisePct": null,
+          "estimate": {
+            "value": 0.13066,
+            "unit": "USD",
+            "source": {
+              "url": "https://finance.yahoo.com/quote/BXDC/analysis",
+              "label": "Yahoo · earningsTrend (4 analysts)",
+              "provenance": "wire",
+              "locator": null
+            },
+            "asOf": "2026-12-31",
+            "fetchedAt": "2026-12-14T11:08:30.887Z",
+            "method": "yahoo",
+            "confidence": 0.75,
+            "low": 0.11,
+            "high": 0.15266,
+            "numberOfAnalysts": 4
+          },
+          "actual": null,
+          "prior": null
+        }
+      ],
       "guidance": [],
       "reaction": {
         "benchmark": "SPX",
