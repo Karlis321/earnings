@@ -308,42 +308,42 @@
       "guidance": [],
       "reaction": {
         "benchmark": "CL=F",
-        "baselineDate": "2025-12-16",
-        "baselineClose": 17.969999313354492,
+        "baselineDate": "2025-12-17",
+        "baselineClose": 17.100000381469727,
         "points": [
           {
             "horizon": "d1",
-            "absReturn": -0.04841396578341668,
-            "excessReturn": -0.060536241220293385,
+            "absReturn": 0.00935671601419915,
+            "excessReturn": 0.005602641929012198,
             "benchmark": "CL=F",
-            "computedAt": "2026-12-16T10:49:43.053Z",
+            "computedAt": "2026-12-17T03:47:52.366Z",
             "populatesOn": null,
             "status": "matured"
           },
           {
             "horizon": "d3",
-            "absReturn": -0.02726765664114513,
-            "excessReturn": -0.05241691262334201,
+            "absReturn": 0.07134498749348184,
+            "excessReturn": 0.03434105925534489,
             "benchmark": "CL=F",
-            "computedAt": "2026-12-16T10:49:43.053Z",
+            "computedAt": "2026-12-17T03:47:52.366Z",
             "populatesOn": null,
             "status": "matured"
           },
           {
             "horizon": "w1",
-            "absReturn": 0.032276012569183846,
-            "excessReturn": -0.02399322181825149,
+            "absReturn": 0.08421055566864559,
+            "excessReturn": 0.041128683902895556,
             "benchmark": "CL=F",
-            "computedAt": "2026-12-16T10:49:43.053Z",
+            "computedAt": "2026-12-17T03:47:52.366Z",
             "populatesOn": null,
             "status": "matured"
           },
           {
             "horizon": "m1",
-            "absReturn": 0.12353930470399742,
-            "excessReturn": 0.048091536757406766,
+            "absReturn": 0.177192907117143,
+            "excessReturn": 0.09853717537069831,
             "benchmark": "CL=F",
-            "computedAt": "2026-12-16T10:49:43.053Z",
+            "computedAt": "2026-12-17T03:47:52.366Z",
             "populatesOn": null,
             "status": "matured"
           }
@@ -1516,13 +1516,13 @@
       "kind": "earnings",
       "period": "FY2026 Q3",
       "scheduledDate": "2026-12-30",
-      "eventDate": null,
+      "eventDate": "2026-10-21",
       "timing": null,
       "expectation": "unset",
       "guidanceMove": null,
-      "freshness": "stale",
-      "provenance": "estimator-median-gap",
-      "provenanceAsOf": "2026-12-09T08:14:07.671Z",
+      "freshness": "fresh",
+      "provenance": "yahoo-earnings-chart",
+      "provenanceAsOf": "2026-12-17T03:17:31.143Z",
       "cadence": "quarterly",
       "metrics": [
         {
@@ -1598,22 +1598,337 @@
           "surprisePct": null,
           "estimate": null,
           "actual": {
-            "value": 17.924,
+            "value": 19.304,
             "unit": "USD",
             "source": {
-              "url": "https://finance.yahoo.com/quote/LBRT/financials",
-              "label": "Yahoo · fundamentals-timeseries",
+              "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/",
+              "label": "SEC EDGAR · 10-Q · OperatingIncomeLoss",
+              "provenance": "regulatory",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-17T03:17:31.143Z",
+            "method": "filing_manual",
+            "confidence": 0.98
+          },
+          "prior": null,
+          "superseded": [
+            {
+              "value": 17.924,
+              "unit": "USD",
+              "source": "Yahoo · fundamentals-timeseries",
+              "asOf": "2026-09-30",
+              "fetchedAt": "2026-12-14T10:23:47.732Z",
+              "replaced_at": "2026-12-17T03:17:31.143Z",
+              "replaced_by": "rederive-sec-xbrl",
+              "pct_delta": -7.148777455449642
+            }
+          ]
+        },
+        {
+          "key": "eps_usd",
+          "displayLabel": "EPS",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": {
+            "value": 0.06277,
+            "unit": "USD",
+            "source": {
+              "url": "https://finance.yahoo.com/quote/LBRT/analysis",
+              "label": "Yahoo · earningsChart (consensus)",
               "provenance": "wire",
               "locator": null
             },
             "asOf": "2026-09-30",
-            "fetchedAt": "2026-12-14T10:23:47.732Z",
+            "fetchedAt": "2026-12-17T03:00:07.079Z",
             "method": "yahoo",
-            "confidence": 0.85
+            "confidence": 0.75
+          },
+          "actual": {
+            "value": -0.24,
+            "unit": "USD/shares",
+            "source": {
+              "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/",
+              "label": "SEC EDGAR · 10-Q · EarningsPerShareBasic",
+              "provenance": "regulatory",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-17T03:17:31.143Z",
+            "method": "filing_manual",
+            "confidence": 0.98
+          },
+          "prior": null,
+          "superseded": [
+            {
+              "value": 0.06,
+              "unit": "USD",
+              "source": "Yahoo · earningsChart",
+              "asOf": "2026-09-30",
+              "fetchedAt": "2026-12-17T03:00:07.079Z",
+              "replaced_at": "2026-12-17T03:17:31.143Z",
+              "replaced_by": "rederive-sec-xbrl",
+              "pct_delta": 125
+            }
+          ],
+          "_crossBasisSurprise": [
+            {
+              "value": -4.412936115978984,
+              "actualFamily": "sec",
+              "estimateFamily": "yahoo-chart",
+              "clearedAt": "2026-12-17T04:32:24.777Z"
+            }
+          ]
+        },
+        {
+          "key": "revenue_usd_m",
+          "displayLabel": "revenue (M)",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": null,
+          "actual": {
+            "value": 1196.156,
+            "unit": "USD",
+            "source": {
+              "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/",
+              "label": "SEC EDGAR · 10-Q · Revenues",
+              "provenance": "regulatory",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-17T03:17:31.143Z",
+            "method": "filing_manual",
+            "confidence": 0.98
+          },
+          "prior": null
+        },
+        {
+          "key": "cost_of_revenue_usd_m",
+          "displayLabel": "cost of revenue (M)",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": null,
+          "actual": {
+            "value": 995.049,
+            "unit": "USD",
+            "source": {
+              "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/",
+              "label": "SEC EDGAR · 10-Q · CostOfGoodsAndServicesSold",
+              "provenance": "regulatory",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-17T03:17:31.143Z",
+            "method": "filing_manual",
+            "confidence": 0.98
+          },
+          "prior": null
+        },
+        {
+          "key": "eps_diluted_usd",
+          "displayLabel": "eps diluted usd",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": null,
+          "actual": {
+            "value": -0.24,
+            "unit": "USD/shares",
+            "source": {
+              "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/",
+              "label": "SEC EDGAR · 10-Q · EarningsPerShareDiluted",
+              "provenance": "regulatory",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-17T03:17:31.143Z",
+            "method": "filing_manual",
+            "confidence": 0.98
+          },
+          "prior": null
+        },
+        {
+          "key": "total_cash_usd_m",
+          "displayLabel": "total cash (M)",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": null,
+          "actual": {
+            "value": 118.973,
+            "unit": "USD",
+            "source": {
+              "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/",
+              "label": "SEC EDGAR · 10-Q · CashAndCashEquivalentsAtCarryingValue",
+              "provenance": "regulatory",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-17T03:17:31.143Z",
+            "method": "filing_manual",
+            "confidence": 0.98
+          },
+          "prior": null
+        },
+        {
+          "key": "long_term_debt_usd_m",
+          "displayLabel": "long term debt (M)",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": null,
+          "actual": {
+            "value": 1290.572,
+            "unit": "USD",
+            "source": {
+              "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/",
+              "label": "SEC EDGAR · 10-Q · LongTermDebt",
+              "provenance": "regulatory",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-17T03:17:31.143Z",
+            "method": "filing_manual",
+            "confidence": 0.98
+          },
+          "prior": null
+        },
+        {
+          "key": "short_term_debt_usd_m",
+          "displayLabel": "short term debt (M)",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": null,
+          "actual": {
+            "value": 11.906,
+            "unit": "USD",
+            "source": {
+              "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/",
+              "label": "SEC EDGAR · 10-Q · LongTermDebtCurrent",
+              "provenance": "regulatory",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-17T03:17:31.143Z",
+            "method": "filing_manual",
+            "confidence": 0.98
+          },
+          "prior": null
+        },
+        {
+          "key": "shareholders_equity_usd_m",
+          "displayLabel": "shareholders equity (M)",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": null,
+          "actual": {
+            "value": 1920.698,
+            "unit": "USD",
+            "source": {
+              "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/",
+              "label": "SEC EDGAR · 10-Q · StockholdersEquity",
+              "provenance": "regulatory",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-17T03:17:31.143Z",
+            "method": "filing_manual",
+            "confidence": 0.98
+          },
+          "prior": null
+        },
+        {
+          "key": "weighted_diluted_shares_m",
+          "displayLabel": "weighted diluted shares m",
+          "isHeadline": false,
+          "surprisePct": null,
+          "estimate": null,
+          "actual": {
+            "value": 163.191,
+            "unit": "shares",
+            "source": {
+              "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/",
+              "label": "SEC EDGAR · 10-Q · WeightedAverageNumberOfDilutedSharesOutstanding",
+              "provenance": "regulatory",
+              "locator": null
+            },
+            "asOf": "2026-09-30",
+            "fetchedAt": "2026-12-17T03:17:31.143Z",
+            "method": "filing_manual",
+            "confidence": 0.98
           },
           "prior": null
         }
       ],
+      "guidance": [],
+      "reaction": {
+        "benchmark": "CL=F",
+        "baselineDate": "2026-10-21",
+        "baselineClose": 16.690000534057617,
+        "points": [
+          {
+            "horizon": "d1",
+            "absReturn": -0.07849013647084745,
+            "excessReturn": -0.10237072996940971,
+            "benchmark": "CL=F",
+            "computedAt": "2026-12-17T03:47:52.366Z",
+            "populatesOn": null,
+            "status": "matured"
+          },
+          {
+            "horizon": "d3",
+            "absReturn": -0.03714804190498524,
+            "excessReturn": -0.08460044064862855,
+            "benchmark": "CL=F",
+            "computedAt": "2026-12-17T03:47:52.366Z",
+            "populatesOn": null,
+            "status": "matured"
+          },
+          {
+            "horizon": "w1",
+            "absReturn": 0.055122830848123285,
+            "excessReturn": -0.002828761174427999,
+            "benchmark": "CL=F",
+            "computedAt": "2026-12-17T03:47:52.366Z",
+            "populatesOn": null,
+            "status": "matured"
+          },
+          {
+            "horizon": "m1",
+            "absReturn": -0.2690234021041632,
+            "excessReturn": -0.12553392992239593,
+            "benchmark": "CL=F",
+            "computedAt": "2026-12-17T03:47:52.366Z",
+            "populatesOn": null,
+            "status": "matured"
+          }
+        ]
+      },
+      "sources": {
+        "windowStart": "2026-12-28",
+        "windowEnd": "2027-02-03",
+        "capturedAt": null,
+        "items": [],
+        "engineStatus": []
+      },
+      "eventDateSource": "yahoo-earnings-chart-reportedDate",
+      "sourceLink": {
+        "url": "https://finance.yahoo.com/quote/LBRT/earnings-history",
+        "kind": "fallback"
+      }
+    },
+    {
+      "id": "evt-gswkug",
+      "ticker": "LBRT US",
+      "kind": "earnings",
+      "period": "FY2026 Q4",
+      "scheduledDate": "2027-01-20",
+      "eventDate": null,
+      "timing": null,
+      "expectation": "unset",
+      "guidanceMove": null,
+      "freshness": "stale",
+      "provenance": "estimator-median-gap",
+      "provenanceAsOf": "2026-12-17T03:47:49.625Z",
+      "cadence": "quarterly",
+      "metrics": [],
       "guidance": [],
       "reaction": {
         "benchmark": "CL=F",
@@ -1626,7 +1941,7 @@
             "excessReturn": null,
             "benchmark": "CL=F",
             "computedAt": null,
-            "populatesOn": "2027-01-02"
+            "populatesOn": "2027-01-23"
           },
           {
             "horizon": "d3",
@@ -1634,7 +1949,7 @@
             "excessReturn": null,
             "benchmark": "CL=F",
             "computedAt": null,
-            "populatesOn": "2027-01-04"
+            "populatesOn": "2027-01-25"
           },
           {
             "horizon": "w1",
@@ -1642,7 +1957,7 @@
             "excessReturn": null,
             "benchmark": "CL=F",
             "computedAt": null,
-            "populatesOn": "2027-01-06"
+            "populatesOn": "2027-01-27"
           },
           {
             "horizon": "m1",
@@ -1650,13 +1965,13 @@
             "excessReturn": null,
             "benchmark": "CL=F",
             "computedAt": null,
-            "populatesOn": "2027-01-22"
+            "populatesOn": "2027-02-12"
           }
         ]
       },
       "sources": {
-        "windowStart": "2026-12-28",
-        "windowEnd": "2027-02-03",
+        "windowStart": "2027-01-18",
+        "windowEnd": "2027-02-24",
         "capturedAt": null,
         "items": [],
         "engineStatus": []
